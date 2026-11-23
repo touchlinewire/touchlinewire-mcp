@@ -13,14 +13,21 @@ Powered by [Touchline Wire](https://touchlinewire.com/fpl). **Zero API keys or s
 
 ## ⚡ Quickstart
 
-### Option 1: Zero-Install Remote HTTP MCP (`https://touchlinewire.com/mcp`)
+### Option 1: One-Line CLI / Plugin Install (`https://touchlinewire.com/mcp`)
 
-Connect directly over Streamable HTTP (`MCP 2025-03-26`) with zero local runtime:
+Connect directly over Streamable HTTP (`MCP 2025-03-26`) with zero local runtime or install directly via your CLI plugin manifest:
 
 ```bash
-# Claude Code CLI
+# Claude Code CLI (direct HTTP or via .claude-plugin/plugin.json)
 claude mcp add --transport http touchlinewire https://touchlinewire.com/mcp
+
+# Gemini CLI Extension (via gemini-extension.json)
+gemini extensions install https://github.com/touchlinewire/touchlinewire-mcp
 ```
+
+- **Claude Code Plugin:** `.claude-plugin/plugin.json` → `./.mcp.json`
+- **Codex Plugin:** `.codex-plugin/plugin.json` → `./.mcp.json`
+- **Gemini CLI Extension:** `gemini-extension.json`
 
 Or in `.cursor/mcp.json` / `vscode` / `mcp.json`:
 ```json

@@ -1,0 +1,45 @@
+{
+  "name": "touchlinewire-mcp",
+  "version": "1.2.1",
+  "description": "Zero-auth MCP server for 2026/27 Fantasy Premier League (FPL) expected minutes, captaincy picks, differentials & transfer trends, plus Premier League predicted starting XIs, injuries, PGMOL referees & standings.",
+  "author": {
+    "name": "Touchline Wire",
+    "url": "https://touchlinewire.com"
+  },
+  "homepage": "https://touchlinewire.com/docs",
+  "repository": "https://github.com/touchlinewire/touchlinewire-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "codex",
+    "premier-league",
+    "football",
+    "soccer",
+    "fantasy-premier-league",
+    "fpl",
+    "expected-minutes",
+    "lineups",
+    "referees",
+    "touchline-wire"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Touchline Wire",
+    "shortDescription": "Zero-auth 2026/27 FPL & Premier League tactical intelligence",
+    "longDescription": "Zero-auth Streamable HTTP MCP server providing live 2026/27 Fantasy Premier League expected minutes (Start %), captaincy picks, differentials, transfer trends, RoboKlopp predicted Starting XIs, medical injury wires, PGMOL referee dossiers, and league standings.",
+    "developerName": "Touchline Wire",
+    "category": "Sports",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://touchlinewire.com",
+    "privacyPolicyURL": "https://touchlinewire.com/privacy.html",
+    "termsOfServiceURL": "https://touchlinewire.com/terms.html",
+    "defaultPrompt": [
+      "Audit my FPL squad for expected minutes, injuries, and 4-yellow-card tightrope risks",
+      "Show RoboKlopp's predicted Starting 11s for this weekend's Premier League fixtures"
+    ]
+  }
+}

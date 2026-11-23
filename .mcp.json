@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "touchlinewire": {
+      "type": "http",
+      "url": "https://touchlinewire.com/mcp"
+    }
+  }
+}

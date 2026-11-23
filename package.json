@@ -40,6 +40,10 @@
   "files": [
     "src",
     ".well-known",
+    ".mcp.json",
+    ".claude-plugin",
+    ".codex-plugin",
+    "gemini-extension.json",
     "README.md",
     "package.json"
   ],

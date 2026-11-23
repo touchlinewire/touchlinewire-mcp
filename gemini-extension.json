@@ -1,0 +1,10 @@
+{
+  "name": "touchlinewire-mcp",
+  "version": "1.2.1",
+  "description": "Zero-auth MCP server for 2026/27 Fantasy Premier League (FPL) expected minutes, captaincy picks, differentials & transfer trends, plus Premier League predicted starting XIs, injuries, PGMOL referees & standings.",
+  "mcpServers": {
+    "touchlinewire": {
+      "httpUrl": "https://touchlinewire.com/mcp"
+    }
+  }
+}
